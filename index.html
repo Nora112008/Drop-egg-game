@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drop Egg Game</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/plugins/bootstrap.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <div id="Game">
+        <nav class="text-center py-2 text-light">
+            <h5>Score : <span class="score">0</span> |
+            <span class="text-danger">Life Score</span>: <span id="LifeScore">5</span> |
+            Highest Score : <span id="HighestScore">0</span> |
+            Use mouse or finger to control</h5>
+        </nav>
+
+        <div id="ChickenContainer">
+            <div class="chicken">
+                <i class="fa-solid fa-egg egg"></i>
+                <img src="./image/hen-right.png" alt="">
+            </div>
+            <div class="chicken">
+                <i class="fa-solid fa-egg egg"></i>
+                <img src="./image/hen-right.png" alt="">
+            </div>
+            <div class="chicken">
+                <i class="fa-solid fa-egg egg"></i>
+                <img src="./image/hen-right.png" alt="">
+            </div>
+        </div>
+
+        <div id="Start" class="bg-success text-light">
+            <h4 class="text-center">Start Game</h4>
+        </div>
+
+        <div id="Basket">
+            <img src="./image/basket2.png" alt="">
+            <span class="score">0</span>
+        </div>
+
+        <div id="BrokenEggContainer">
+            <div class="brokenEgg">
+                <img src="./image/brokenEgg.png" alt="">
+            </div>
+            <div class="brokenEgg">
+                <img src="./image/brokenEgg.png" alt="">
+            </div>
+            <div class="brokenEgg">
+                <img src="./image/brokenEgg.png" alt="">
+            </div>
+        </div>
+        
+        <footer>
+            <img src="./image/Easter-Eggs.png" class="img-fluid" alt="">
+        </footer>
+    </div>
+    
+
+    <script src="./js/plugins/jQuery.js"></script>
+    <script src="./js/plugins/bootstrap.js"></script>
+    <script src="./js/functions.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+@use "./abstracts/" as *;
+
+#Game{
+    background-image: -webkit-gradient(linear, left top, left bottom, from(#1e528e), color-stop(50%, #728a7c), to(#e9ce5d));
+    background-image: linear-gradient(to bottom, #1e528e, #728a7c, #e9ce5d);
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+    touch-action: none;
+
+    nav{
+        background-color: indigo;
+        @include respond(350){
+            h5{
+                font-size: 14px;
+            }
+        }
+        @include respond(650){
+            h5{
+                font-size: 18px;
+            }
+        }
+    }
+
+    #ChickenContainer{
+        position: relative;
+        height: 100px;
+        margin-top: 20px;
+
+        &::before{
+            @include createEle();
+            @include distance($h: 20px);
+            background-color: #333;
+            @include position($b: 0%, $l: 0%);
+
+            @include respond(350){
+            @include position($b: 50%, $l: 0%);
+            }
+            @include respond(650){
+            @include position($b: 20%, $l: 0%);
+            }
+             @include respond(1050){
+            @include position($b: 0%, $l: 0%);
+            }
+        }
+
+        .chicken{
+            @include position($t: 0, $l: 0);
+            transform: translateX(-50%);
+
+
+            @for $i from 0 through 3{
+                &:nth-of-type(#{$i}){
+                left: #{$i * 25%};
+            }
+            }
+
+            i{
+                @include position($t: 50%, $l: 50%);
+                transform: translate(-50%, -50%);
+                color: #fff;
+            }
+
+            img{
+                width: 100px;
+                position: relative;
+                @include respond(350){
+                    width: 50px;
+                }
+                @include respond(650){
+                    width: 80px;
+                }
+                @include respond(1050){
+                    width: 100px;
+                }
+            }
+        }
+    }
+
+    #Start{
+        @include position($t: 50%, $l:  0%);
+        width: 100%;
+        transform: translateY(-50%);
+        padding: 15px 0px;
+        cursor: pointer;
+    }
+
+    #Basket{
+        width: fit-content;
+        @include position($b: 30%, $l: 0%);
+
+        img{
+            width: 200px;
+            @include respond(350){
+                width: 100px;
+            }
+            @include respond(650){
+                width: 150px;
+            }
+        }
+
+        span{
+            @include position($b: 5%, $l: 50%);
+            transform: translateX(-50%);
+            font-weight: bolder;
+            font-size: 20px;
+            color: #fff;
+        }
+    }
+
+    #BrokenEggContainer{
+        height: 100px;
+        margin-top: 20px;
+        width: 100%;
+        z-index: 10;
+        @include position($b: 10%, $l: 0);
+
+        .brokenEgg{
+            @include position($t: 0, $l: 0);
+            transform: translateX(-50%);
+            display: none;
+
+
+            @for $i from 0 through 3{
+                &:nth-of-type(#{$i}){
+                left: #{$i * 25%};
+            }
+            }
+
+            img{
+                width: 100px;
+                position: relative;
+                @include respond(350){
+                width: 50px;
+            }
+             @include respond(850){
+                width: 60px;
+            }
+            }
+        }
+    }
+
+    footer{
+        @include position($b: 0%, $l: 0%);
+        width: 100%;
+    }
+}

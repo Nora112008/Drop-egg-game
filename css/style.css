@@ -1,0 +1,226 @@
+#Game {
+  background-image: -webkit-gradient(linear, left top, left bottom, from(#1e528e), color-stop(50%, #728a7c), to(#e9ce5d));
+  background-image: linear-gradient(to bottom, #1e528e, #728a7c, #e9ce5d);
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+  touch-action: none;
+}
+#Game nav {
+  background-color: indigo;
+}
+@media (max-width: 1300px) {
+  #Game nav h5 {
+    font-size: 14px;
+  }
+}
+@media (min-width: 577px) and (max-width: 1300px) {
+  #Game nav h5 {
+    font-size: 18px;
+  }
+}
+#Game #ChickenContainer {
+  position: relative;
+  height: 100px;
+  margin-top: 20px;
+}
+#Game #ChickenContainer::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 100%;
+  width: 100%;
+  height: 20px;
+  background-color: #333;
+  position: absolute;
+  top: initial;
+  bottom: 0%;
+  right: initial;
+  left: 0%;
+  z-index: initial;
+}
+@media (max-width: 1300px) {
+  #Game #ChickenContainer::before {
+    position: absolute;
+    top: initial;
+    bottom: 50%;
+    right: initial;
+    left: 0%;
+    z-index: initial;
+  }
+}
+@media (min-width: 577px) and (max-width: 1300px) {
+  #Game #ChickenContainer::before {
+    position: absolute;
+    top: initial;
+    bottom: 20%;
+    right: initial;
+    left: 0%;
+    z-index: initial;
+  }
+}
+@media (min-width: 992px) and (max-width: 1300px) {
+  #Game #ChickenContainer::before {
+    position: absolute;
+    top: initial;
+    bottom: 0%;
+    right: initial;
+    left: 0%;
+    z-index: initial;
+  }
+}
+#Game #ChickenContainer .chicken {
+  position: absolute;
+  top: 0;
+  bottom: initial;
+  right: initial;
+  left: 0;
+  z-index: initial;
+  transform: translateX(-50%);
+}
+#Game #ChickenContainer .chicken:nth-of-type(0) {
+  left: 0%;
+}
+#Game #ChickenContainer .chicken:nth-of-type(1) {
+  left: 25%;
+}
+#Game #ChickenContainer .chicken:nth-of-type(2) {
+  left: 50%;
+}
+#Game #ChickenContainer .chicken:nth-of-type(3) {
+  left: 75%;
+}
+#Game #ChickenContainer .chicken i {
+  position: absolute;
+  top: 50%;
+  bottom: initial;
+  right: initial;
+  left: 50%;
+  z-index: initial;
+  transform: translate(-50%, -50%);
+  color: #fff;
+}
+#Game #ChickenContainer .chicken img {
+  width: 100px;
+  position: relative;
+}
+@media (max-width: 1300px) {
+  #Game #ChickenContainer .chicken img {
+    width: 50px;
+  }
+}
+@media (min-width: 577px) and (max-width: 1300px) {
+  #Game #ChickenContainer .chicken img {
+    width: 80px;
+  }
+}
+@media (min-width: 992px) and (max-width: 1300px) {
+  #Game #ChickenContainer .chicken img {
+    width: 100px;
+  }
+}
+#Game #Start {
+  position: absolute;
+  top: 50%;
+  bottom: initial;
+  right: initial;
+  left: 0%;
+  z-index: initial;
+  width: 100%;
+  transform: translateY(-50%);
+  padding: 15px 0px;
+  cursor: pointer;
+}
+#Game #Basket {
+  width: fit-content;
+  position: absolute;
+  top: initial;
+  bottom: 30%;
+  right: initial;
+  left: 0%;
+  z-index: initial;
+}
+#Game #Basket img {
+  width: 200px;
+}
+@media (max-width: 1300px) {
+  #Game #Basket img {
+    width: 100px;
+  }
+}
+@media (min-width: 577px) and (max-width: 1300px) {
+  #Game #Basket img {
+    width: 150px;
+  }
+}
+#Game #Basket span {
+  position: absolute;
+  top: initial;
+  bottom: 5%;
+  right: initial;
+  left: 50%;
+  z-index: initial;
+  transform: translateX(-50%);
+  font-weight: bolder;
+  font-size: 20px;
+  color: #fff;
+}
+#Game #BrokenEggContainer {
+  height: 100px;
+  margin-top: 20px;
+  width: 100%;
+  z-index: 10;
+  position: absolute;
+  top: initial;
+  bottom: 10%;
+  right: initial;
+  left: 0;
+  z-index: initial;
+}
+#Game #BrokenEggContainer .brokenEgg {
+  position: absolute;
+  top: 0;
+  bottom: initial;
+  right: initial;
+  left: 0;
+  z-index: initial;
+  transform: translateX(-50%);
+  display: none;
+}
+#Game #BrokenEggContainer .brokenEgg:nth-of-type(0) {
+  left: 0%;
+}
+#Game #BrokenEggContainer .brokenEgg:nth-of-type(1) {
+  left: 25%;
+}
+#Game #BrokenEggContainer .brokenEgg:nth-of-type(2) {
+  left: 50%;
+}
+#Game #BrokenEggContainer .brokenEgg:nth-of-type(3) {
+  left: 75%;
+}
+#Game #BrokenEggContainer .brokenEgg img {
+  width: 100px;
+  position: relative;
+}
+@media (max-width: 1300px) {
+  #Game #BrokenEggContainer .brokenEgg img {
+    width: 50px;
+  }
+}
+@media (min-width: 769px) and (max-width: 1300px) {
+  #Game #BrokenEggContainer .brokenEgg img {
+    width: 60px;
+  }
+}
+#Game footer {
+  position: absolute;
+  top: initial;
+  bottom: 0%;
+  right: initial;
+  left: 0%;
+  z-index: initial;
+  width: 100%;
+}
+
+/*# sourceMappingURL=style.css.map */
